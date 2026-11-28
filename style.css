@@ -1,0 +1,104 @@
+:root {
+  --vert: #235339;
+  --creme: #faf9f5;
+  --encre: #1f2924;
+}
+ 
+* {
+  box-sizing: border-box;
+}
+ 
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--creme);
+  color: var(--encre);
+  line-height: 1.5;
+}
+ 
+.top {
+  background: var(--vert);
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+ 
+.top h1 {
+  margin: 0 0 0.25rem;
+}
+ 
+.top p {
+  margin: 0;
+  opacity: 0.85;
+}
+ 
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+ 
+.card {
+  background: #ffffff;
+  border: 1px solid #e2dfd7;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+}
+ 
+.card h2 {
+  margin-top: 0;
+  color: var(--vert);
+}
+ 
+.score {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+.msg {
+  min-height: 1.5rem;
+  font-weight: bold;
+}
+ 
+.card input {
+  font: inherit;
+  width: 5rem;
+  padding: 0.5rem;
+  margin-right: 0.4rem;
+  text-align: center;
+}
+ 
+.btn {
+  font: inherit;
+  background: var(--vert);
+  color: #ffffff;
+  border: 0;
+  border-radius: 6px;
+  padding: 0.6rem 1.1rem;
+  cursor: pointer;
+}
+ 
+.btn:hover {
+  background: #1f4d36;
+}
+ 
+.btn-ghost {
+  background: transparent;
+  color: var(--vert);
+  border: 1px solid var(--vert);
+}
+.btn-ghost:hover {
+  background: #e4f1e8;
+}
+ 
+.bottom {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  color: #5c645f;
+  font-size: 0.9rem;
+}
+
